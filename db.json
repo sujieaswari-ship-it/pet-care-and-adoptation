@@ -1,0 +1,55 @@
+{
+  "pets": [
+    {
+      "id": 1,
+      "name": "Bella",
+      "breed": "Golden Retriever",
+      "age": "2 Yrs",
+      "type": "dog",
+      "description": "A friendly and playful Golden Retriever who loves kids.",
+      "image_url": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60",
+      "status": "Available"
+    },
+    {
+      "id": 2,
+      "name": "Luna",
+      "breed": "Siamese",
+      "age": "1 Yr",
+      "type": "cat",
+      "description": "A calm and independent Siamese cat looking for a quiet home.",
+      "image_url": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60",
+      "status": "Available"
+    },
+    {
+      "id": 3,
+      "name": "Charlie",
+      "breed": "Beagle",
+      "age": "3 Yrs",
+      "type": "dog",
+      "description": "An energetic Beagle who loves outdoor adventures.",
+      "image_url": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60",
+      "status": "Available"
+    },
+    {
+      "id": 4,
+      "name": "Max",
+      "breed": "German Shepherd",
+      "age": "4 Yrs",
+      "type": "dog",
+      "description": "Loyal and protective German Shepherd, great for active families.",
+      "image_url": "https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60",
+      "status": "Available"
+    },
+    {
+      "id": 5,
+      "name": "Cleo",
+      "breed": "Persian",
+      "age": "5 Yrs",
+      "type": "cat",
+      "description": "Fluffy and affectionate Persian cat who loves naps.",
+      "image_url": "https://images.unsplash.com/photo-1573865526739-10659fec78a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60",
+      "status": "Available"
+    }
+  ],
+  "applications": []
+}
